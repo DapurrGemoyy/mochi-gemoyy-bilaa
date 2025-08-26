@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Cemilan Manis</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff0f5;
+        }
+        header {
+            background: linear-gradient(90deg, pink, violet, lightblue);
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav {
+            background: pink;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            display: flex;
+        }
+        .sidebar {
+            width: 20%;
+            background: #ffb6c1;
+            padding: 20px;
+            color: white;
+            font-weight: bold;
+        }
+        .content {
+            width: 80%;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 15px;
+        }
+        .card img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+        .card h3 {
+            margin: 10px 0 5px;
+            color: #ff69b4;
+        }
+        .card p {
+            color: #555;
+        }
+        footer {
+            text-align: center;
+            background: pink;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        TOKO CEMILAN MANIS
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Produk</a>
+        <a href="#">Kontak</a>
+    </nav>
+
+    <div class="container">
+        <div class="sidebar">
+            Navigasi<br>
+            - Mochi<br>
+            - Lollipop<br>
+            - Marshmallow<br>
+            - Es Krim
+        </div>
+
+        <div class="content">
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Mochi">
+                <h3>Mochi</h3>
+                <p>Rp 8.000</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Lollipop">
+                <h3>Lollipop</h3>
+                <p>Rp 5.000</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Marshmallow">
+                <h3>Marshmallow</h3>
+                <p>Rp 6.000</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Es Krim">
+                <h3>Es Krim</h3>
+                <p>Rp 10.000</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Hubungi kami: cemilanmanis@email.com | 0856-0188-1509
+    </footer>
+
+</body>
+</html>
